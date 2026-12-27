@@ -9,6 +9,10 @@
     {"name":"inst_4082D2ED","path":"rooms/intro_room/intro_room.yy",},
     {"name":"inst_716D7405","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_5A308A50","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_59DE0952","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_12F14D03","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_14F2AAC","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_7A1A2BD2","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[
