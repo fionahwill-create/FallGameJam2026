@@ -55,6 +55,7 @@
     {"id":{"name":"obj_mc","path":"objects/obj_mc/obj_mc.yy",},},
     {"id":{"name":"obj_return_to_start","path":"objects/obj_return_to_start/obj_return_to_start.yy",},},
     {"id":{"name":"obj_save","path":"objects/obj_save/obj_save.yy",},},
+    {"id":{"name":"obj_slot","path":"objects/obj_slot/obj_slot.yy",},},
     {"id":{"name":"obj_textbox","path":"objects/obj_textbox/obj_textbox.yy",},},
     {"id":{"name":"obj_x","path":"objects/obj_x/obj_x.yy",},},
     {"id":{"name":"objdemo","path":"objects/objdemo/objdemo.yy",},},
