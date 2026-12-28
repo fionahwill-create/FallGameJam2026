@@ -65,6 +65,10 @@ portrait_height = sprite_get_height(shin_cocky);
 
 portrait_side = PORTRAIT_SIDE.LEFT;
 
+checkpoint_sprite = -1;
+checkpoint_width = sprite_get_width(full_checkpoint);
+checkpoint_height = sprite_get_height(full_checkpoint);
+
 // Decides where sprites will show up!
 enum PORTRAIT_SIDE {
 	LEFT,
@@ -104,4 +108,9 @@ setText = function(newText) {
 	text = newText; //a new line of dialogue in a topic!
 	text_length = string_length(newText);
 	test_progress = 0; //start typing fresh in a box!
+}
+
+// Sets the graphic that should be shown out
+setSprite = function(newSprite) {
+	sprite = newSprite; 
 }
