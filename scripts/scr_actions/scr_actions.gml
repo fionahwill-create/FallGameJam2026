@@ -6,6 +6,8 @@
 #macro CHOICE new ChoiceAction
 #macro OPTION new OptionAction
 #macro GOTO new GotoAction
+// Makes it possible to call a checkpoint graphic
+#macro SPRITE new CheckPointGraphic
 
 // Constructs the structure for one bit of dialogue
 //it's lowk just a template!
@@ -81,5 +83,16 @@ function GotoAction(_topic): DialogueAction() constructor {
 	
 	act = function(textbox) {
 		textbox.setTopic(topic);
+	}
+}
+
+//creates a sprite!
+function CheckPointGraphic(_sprite): DialogueAction() constructor {
+	//text = _text;
+	check_sprite = _sprite;
+	
+	//causes the UI graphic to show !
+	act = function(sprite) {
+		sprite.checkpoint_sprite = check_sprite;
 	}
 }

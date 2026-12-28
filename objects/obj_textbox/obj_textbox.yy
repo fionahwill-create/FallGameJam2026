@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_textbox",
-    "path":"sprites/spr_textbox/spr_textbox.yy",
+    "name":"spr_magnuschat",
+    "path":"sprites/spr_magnuschat/spr_magnuschat.yy",
   },
   "spriteMaskId":null,
   "visible":true,
