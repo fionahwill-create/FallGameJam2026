@@ -386,7 +386,7 @@ global.topics[$ "DaphneeCap"] = [
 	SPEAKER(""),
 	TEXT("You're about to respond that it's alright because he's been a perfect example of who not to be on a first date, but before you can say anything, someone only barely visible in your peripheral raises her hand and waves frantically at you."),
 	SPEAKER("????", daphnee_shock),
-	SPRITE(spr_daphneecheckpoint),
+	//SPRITE(spr_daphneecheckpoint),
 	TEXT("Hey, are you talking about the Leg Witch!?"),
 	SPEAKER(""),
 	TEXT("The woman before you is a pretty-looking young woman with a petty grin and a twinkle in her eye. Her demeanor looks somewhat relaxed, but her eyebrows are knit together and her shoulders are rigid with something closer to frustration."),
@@ -605,7 +605,7 @@ global.topics[$ "MagnusAdductor"] = [
 	SPEAKER("?????", magnus_shock),
 	TEXT("Don't let her beauty deceive you! She's not what she looks like!"),
 	SPEAKER(""),
-	SPRITE(spr_magnuscheckpoint),
+	//SPRITE(spr_magnuscheckpoint),
 	TEXT("You look over and find the voice's owner to be a very well-dressed person with vibrant, magenta hair kept neatly past their shoulders and a fun pair of shades over their eyes. They look like a model in every aspect of the word..."),
 	TEXT("...except they don't look like they're in any position to be on a catwalk any time soon since they're... well... missing their legs and all."),
 	SPEAKER("MC"),
@@ -844,7 +844,7 @@ global.topics[$ "EndPt1"] = [
 ];
 
 global.topics[$ "MeetLegWitch"] = [
-	SPRITE(full_checkpoint),
+	//SPRITE(full_checkpoint),
 	SPEAKER(""),
 	TEXT("You wheel yourself to the back of the bar slowly, a tense aura in the air."),
 	TEXT("This is it- your chance to be a good, leg-returning Samaritan while also getting practical, real-life dating experience!"),
